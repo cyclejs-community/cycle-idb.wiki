@@ -1,5 +1,3 @@
-# Planned features
-
 - [x] ~~Store selectors~~
   - [x] ~~get~~
   - [x] ~~getAll~~
