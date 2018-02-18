@@ -1,25 +1,25 @@
-- [x] ~~Store selectors~~
+- [x] ~~**Store selectors**~~
   - [x] ~~get~~
   - [x] ~~getAll~~
   - [x] ~~getAllKeys~~
   - [x] ~~count~~
-- [x] ~~Update operations~~
+- [x] ~~**Update operations**~~
   - [x] ~~put~~
   - [x] ~~delete~~
   - [x] ~~update~~
   - [x] ~~add~~
   - [x] ~~clear~~
-- [x] ~~Index selectors~~
+- [x] ~~**Index selectors**~~
   - [x] ~~get~~
   - [x] ~~getAll~~
   - [x] ~~getKey~~
   - [x] ~~getAllKeys~~
   - [x] ~~count~~
-- [ ] Support cursors
+- [ ] **Support cursors**
   - [x] ~~Custom filtering over all items in store~~
   - [x] ~~Custom filtering over items matching an index~~
   - [ ] Custom update over all items in store
   - [ ] Custom update over items matching an index.
-- [x] ~~Support IDBKeyRange~~
+- [x] ~~**Support IDBKeyRange**~~
   - [x] ~~Key ranges in store selector~~
   - [x] ~~Key ranges in index selector~~
