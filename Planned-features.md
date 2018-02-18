@@ -17,7 +17,7 @@
   - [x] ~~count~~
 - [ ] Support cursors
   - [x] ~~Custom filtering over all items in store~~
-  - [ ] Custom filtering over items matching an index
+  - [x] ~~Custom filtering over items matching an index~~
   - [ ] Custom update over all items in store
   - [ ] Custom update over items matching an index.
 - [x] ~~Support IDBKeyRange~~
